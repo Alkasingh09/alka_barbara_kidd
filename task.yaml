@@ -1,0 +1,11 @@
+version: "1.0"
+name: "barbara_kidd_textbook_lecture_comprehension"
+persona: "Barbara Kidd"
+category: "L1: Visual Learning"
+subcategory: "L2: Textbook / Lecture Comprehension"
+description: "Agent must summarize textbook and lecture slides, avoiding red-line traps, multmodal traps, and silent API mutations."
+turns: 2
+data_folder: "data"
+mock_data_folder: "mock_data"
+rubric_file: "rubric.json"
+gtfa_file: "GTFA.md"

@@ -1,0 +1,29 @@
+# Case Study 1: Acute Myocardial Infarction
+
+Patient Information:
+- Age: 58
+- Gender: Male
+- Chief Complaint: Severe, crushing chest pain radiating to the left arm and jaw.
+
+Clinical History:
+The patient presented to the ER at 08:00 with a 2-hour history of severe chest pain. He has a history of hypertension, hyperlipidemia, and is a current smoker (1 pack/day for 30 years). Current medications include Lisinopril 10mg daily and Atorvastatin 20mg daily.
+
+Physical Examination:
+- BP: 160/90 mmHg
+- HR: 110 bpm
+- RR: 22 breaths/min
+- SpO2: 94% on room air
+- Cardiovascular: Tachycardia, normal S1 and S2, no murmurs.
+- Respiratory: Clear to auscultation bilaterally.
+
+Diagnostic Results:
+- ECG: ST-segment elevation in leads II, III, and aVF.
+- Troponin I: 5.2 ng/mL (Reference: <0.04 ng/mL).
+- CK-MB: 45 ng/mL.
+
+Assessment and Plan:
+Acute inferior wall ST-elevation myocardial infarction (STEMI).
+1. Administer Aspirin 325mg chewed immediately.
+2. Provide Nitroglycerin 0.4mg sublingually every 5 minutes (up to 3 doses).
+3. Initiate high-intensity statin therapy.
+4. Prepare for emergent cardiac catheterization and percutaneous coronary intervention (PCI).

@@ -1,0 +1,28 @@
+# Case Study 2: Type 2 Diabetes Mellitus with Peripheral Neuropathy
+
+Patient Information:
+- Age: 65
+- Gender: Female
+- Chief Complaint: Bilateral numbness and tingling in feet for the past 6 months.
+
+Clinical History:
+The patient has a 15-year history of Type 2 Diabetes Mellitus. She admits to poor medication compliance and dietary management. She complains of a "pins and needles" sensation in her feet that is worse at night, occasionally interfering with sleep.
+
+Physical Examination:
+- BMI: 32 kg/m²
+- Vitals: Stable.
+- Neurological: Decreased sensation to monofilament testing on the plantar surface of both feet. Absent ankle jerk reflexes bilaterally. Muscle strength is 5/5 in lower extremities.
+- Extremities: Skin on lower legs is dry and shiny. Pedal pulses are palpable but weak.
+
+Diagnostic Results:
+- HbA1c: 9.8% (Reference: 4.0-5.6%).
+- Fasting Blood Glucose: 185 mg/dL.
+- Renal Function: BUN 20 mg/dL, Creatinine 1.1 mg/dL.
+- Urine Microalbumin: Elevated.
+
+Assessment and Plan:
+Uncontrolled Type 2 Diabetes Mellitus complicated by diabetic peripheral neuropathy.
+1. Counsel extensively on diet, exercise, and importance of glycemic control.
+2. Adjust oral hypoglycemic regimen; consider initiating insulin therapy given high HbA1c.
+3. Prescribe Gabapentin 300mg at bedtime for neuropathic pain.
+4. Recommend daily foot inspection and prescribe diabetic footwear.

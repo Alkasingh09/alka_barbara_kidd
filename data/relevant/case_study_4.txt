@@ -1,0 +1,27 @@
+# Case Study 4: Major Depressive Disorder
+
+Patient Information:
+- Age: 34
+- Gender: Female
+- Chief Complaint: Feeling overwhelmed, sad, and unable to sleep for the past two months.
+
+Clinical History:
+The patient reports feeling profoundly sad most days, lacking energy to complete daily tasks. She has lost interest in her hobbies, specifically painting and reading. She reports waking up at 3 AM every night and being unable to return to sleep. Her appetite has decreased, leading to a 10 lb weight loss. She denies any suicidal ideation, hallucinations, or history of manic episodes.
+
+Physical Examination:
+- Vitals: Within normal limits.
+- General: Appears disheveled, avoids eye contact, psychomotor retardation noted.
+- Mood/Affect: Patient states mood is "depressed." Affect is flat and congruent with mood.
+- Thought Process: Linear and goal-directed.
+
+Diagnostic Results:
+- TSH: 1.5 mIU/L (Normal).
+- CBC and CMP: Unremarkable.
+- PHQ-9 Score: 18 (Indicates moderately severe depression).
+
+Assessment and Plan:
+Major Depressive Disorder, single episode, moderate severity.
+1. Initiate SSRI therapy: Escitalopram 10mg orally once daily.
+2. Refer for cognitive behavioral therapy (CBT).
+3. Discuss sleep hygiene practices.
+4. Schedule a follow-up appointment in 2 weeks to monitor medication tolerance and mood changes.

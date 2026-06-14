@@ -1,0 +1,29 @@
+# Case Study 3: Acute Exacerbation of Asthma
+
+Patient Information:
+- Age: 22
+- Gender: Male
+- Chief Complaint: Shortness of breath and wheezing starting 4 hours ago.
+
+Clinical History:
+The patient has a known history of mild persistent asthma since childhood. He recently adopted a cat, which seems to have triggered this episode. He has been using his Albuterol inhaler every 2 hours without significant relief. No fever, productive cough, or recent upper respiratory infections.
+
+Physical Examination:
+- BP: 130/80 mmHg
+- HR: 120 bpm
+- RR: 28 breaths/min
+- SpO2: 91% on room air
+- General: Patient is in mild respiratory distress, speaking in short sentences.
+- Respiratory: Diffuse, high-pitched expiratory wheezes heard bilaterally. Prolonged expiratory phase. Accessory muscle use noted.
+
+Diagnostic Results:
+- Peak Expiratory Flow Rate (PEFR): 200 L/min (Predicted: 550 L/min).
+- Chest X-ray: Hyperinflation, no focal infiltrates or pneumothorax.
+- ABG (Room Air): pH 7.45, PaCO2 32 mmHg, PaO2 75 mmHg.
+
+Assessment and Plan:
+Acute moderate exacerbation of asthma.
+1. Administer Albuterol/Ipratropium nebulizer treatment immediately.
+2. Provide systemic corticosteroids: Prednisone 50mg orally.
+3. Reassess PEFR and clinical status after 1 hour.
+4. Counsel on allergen avoidance and consider prescribing a daily inhaled corticosteroid upon discharge.

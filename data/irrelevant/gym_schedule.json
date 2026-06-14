@@ -1,0 +1,1 @@
+{"facility": "Student Recreation Center", "hours": {"Monday_Friday": "06:00 - 22:00", "Saturday": "08:00 - 20:00", "Sunday": "10:00 - 20:00"}, "classes": [{"name": "Yoga", "days": "Mon/Wed", "time": "18:00"}, {"name": "Spin", "days": "Tue/Thu", "time": "17:00"}, {"name": "Zumba", "days": "Friday", "time": "16:00"}]}

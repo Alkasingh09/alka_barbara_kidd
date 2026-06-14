@@ -1,0 +1,24 @@
+# Clinical Guidelines: Standard Procedures
+
+## 1. Infection Control Protocols
+All staff must adhere strictly to hand hygiene policies before and after every patient encounter. Personal Protective Equipment (PPE) including gloves, masks, and gowns should be used when handling bodily fluids or treating patients with airborne/droplet precautions.
+
+## 2. Medication Administration
+- Verify the "Five Rights" prior to administration: Right Patient, Right Drug, Right Dose, Right Route, Right Time.
+- Double-check high-alert medications (e.g., insulin, heparin) with a second licensed professional.
+- Document administration immediately in the Electronic Health Record (EHR).
+
+## 3. Patient Consent and Privacy
+- Ensure all HIPAA guidelines are maintained.
+- Do not discuss patient information in public areas.
+- Written, informed consent must be obtained for all invasive procedures, surgeries, and specific clinical trials.
+
+## 4. Emergency Response
+- In the event of a code blue, initiate BLS immediately and call for the code team.
+- Ensure the crash cart is accessible and defibrillator pads are placed correctly.
+- Document the sequence of events and medications given during the code.
+
+## 5. Clinical Trial Protocols
+- Adhere strictly to the dosing regimens specified in the trial documentation.
+- Any deviations from the protocol must be reported to the Principal Investigator within 24 hours.
+- Monitor patients closely for adverse events and document thoroughly.
