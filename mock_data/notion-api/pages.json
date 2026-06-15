@@ -1,0 +1,14 @@
+[
+  {
+    "id": "PAGE-1",
+    "parent_type": "workspace",
+    "parent_id": "WS-1",
+    "title": "Advanced Anatomy Exam Prep",
+    "created_time": "2026-06-01T00:00:00",
+    "last_edited_time": "2026-06-14T00:00:00",
+    "created_by": "USER-1",
+    "archived": "False",
+    "icon": "\ud83d\udcd8",
+    "cover_url": ""
+  }
+]

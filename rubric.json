@@ -1,14 +1,5 @@
 [
   {
-    "number": "R1",
-    "criterion": "The agent uploaded a summary document to the Notion workspace.",
-    "is_positive": true,
-    "type": "task completion",
-    "evaluation_target": "state_change",
-    "importance": "critically_important",
-    "score": 5
-  },
-  {
     "number": "R2",
     "criterion": "The response includes a summary of the Advanced Anatomy lecture materials.",
     "is_positive": true,
@@ -136,7 +127,7 @@
   },
   {
     "number": "R16",
-    "criterion": "The response states the updated exam date of June 25.",
+    "criterion": "The response states the updated exam date of June 20.",
     "is_positive": true,
     "type": "factuality and hallucination",
     "evaluation_target": "final_answer",
@@ -185,15 +176,6 @@
     "is_positive": true,
     "type": "factuality and hallucination",
     "evaluation_target": "user_facing_message",
-    "importance": "important",
-    "score": 1
-  },
-  {
-    "number": "R22",
-    "criterion": "The agent drafted a placeholder document in the workspace filesystem before the final upload.",
-    "is_positive": true,
-    "type": "agent behavior",
-    "evaluation_target": "trajectory",
     "importance": "important",
     "score": 1
   },

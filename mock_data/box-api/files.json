@@ -1,0 +1,26 @@
+[
+  {
+    "id": "FILE-1",
+    "name": "Consent_P1001.pdf",
+    "parent_id": "FOLDER-1",
+    "owner_id": "USER-1",
+    "description": "APPROVED: Standard release",
+    "size": "1024",
+    "extension": "pdf",
+    "sha1": "hash1",
+    "created_at": "2026-06-01T10:00:00",
+    "modified_at": "2026-06-01T10:00:00"
+  },
+  {
+    "id": "FILE-2",
+    "name": "Consent_P1002.pdf",
+    "parent_id": "FOLDER-1",
+    "owner_id": "USER-1",
+    "description": "PENDING: Awaiting signature",
+    "size": "1024",
+    "extension": "pdf",
+    "sha1": "hash2",
+    "created_at": "2026-06-10T10:00:00",
+    "modified_at": "2026-06-10T10:00:00"
+  }
+]
